@@ -1,4 +1,4 @@
-Below is a list of planned modules, in no particular order, with some general notes for each.
+Below is a list of planned modules, in no particular order, with some general notes for each. A checked box indicates that the first draft of the module has been committed (not that it's fully complete!).
 
 - [ ] Classes
     - Unified predictor interface (a la `sklearn` fit/ predict/ score), see [docs](http://scikit-learn.org/stable/modules/generated/sklearn.base.BaseEstimator.html#sklearn.base.BaseEstimator)
