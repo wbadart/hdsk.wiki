@@ -34,6 +34,10 @@ Below is a list of planned modules, in no particular order, with some general no
 - [ ] Linear Regression
     - gradient descent
 
+- [ ] Frequent Pattern Mining
+    - FP growth
+    - frequent sequence
+
 - [ ] Utilities
     - data loading and IO, data generation
     - parallel strategies & pipelining
