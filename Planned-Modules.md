@@ -27,7 +27,7 @@ Below is a list of planned modules, in no particular order, with some general no
 - [ ] SVM
     - kernel tricks
 
-- [ ] KNN
+- [x] KNN
 
 - [ ] Neural Net
 
