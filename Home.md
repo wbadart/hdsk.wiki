@@ -7,4 +7,4 @@ such as documentation of different design decisions, and a roadmap for future
 modules and features.
 
 If you're looking for library documentation, please visit
-[hdsk.wbadart.info](https://hdsk.wbadart.info).
+[wbadart.info/hdsk](https://wbadart.info/hdsk).
