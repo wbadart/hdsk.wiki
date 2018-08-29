@@ -15,10 +15,11 @@ Below is a list of planned modules, in no particular order, with some general no
 - [x] Clustering
     - encoding for categorical variables?
 
-- [ ] Decision Tree
+- [x] Decision Tree
     - information gain/ entropy measures
     - selection of pruning techniques
     - make it modular, like `kmeans`, to mix and match techniques
+    - [ ] implement pruning methods
 
 - [ ] Ensemble Methods
     - Ada boost
