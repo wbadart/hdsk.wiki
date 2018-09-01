@@ -8,6 +8,7 @@ Below is a list of planned modules, in no particular order, with some general no
     - include cluster quality measures?
     - WIP: needs to be cleaned up
     - parallel confusion matrix?
+    - [ ] k-fold cv
 
 - [x] Naive Bayes
     - still needs some work, but initial draft is committed
